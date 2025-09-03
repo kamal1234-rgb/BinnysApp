@@ -1,0 +1,23 @@
+{
+    "common": {
+        "appName": "Binnys Shop",
+        "home": "Home",
+        "error": "Error"
+    },
+    "user": {
+        "title_one": "Users",
+        "title_other": "Users"
+    },
+    "cart": {
+        "title": "Cart"
+    },
+    "login": {
+       "title": "Login",
+       "email": "Email",
+       "password": "Password",
+       "signupMsg": "Don't have an account? Signup",
+       "fillDetails": "Please fill out all fields",
+       "failedMsg": "Login failed",
+       "loginLoadingMsg": "Logging in..."
+    }
+}
